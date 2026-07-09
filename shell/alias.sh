@@ -24,7 +24,7 @@ alias nvconfig='nvim ~/.config/nvim/init.lua'
 alias h='history'
 
 # shortcut for quickly moving to dotfiles repo
-alias dotfiles="cd ~/dotfiles/;"
+alias dotfiles="cd ~/dotfiles/"
 
 # Edit alias and env files
 alias nvalias="nvim ~/dotfiles/shell/alias.sh"
@@ -32,14 +32,19 @@ alias nvlalias='nvim ~/dotfiles/shell/local_alias.sh'
 alias nvenv='nvim ~/dotfiles/shell/env.sh'
 alias nvlenv='nvim ~/dotfiles/shell/local_env.sh'
 
+# Agents alias
+alias marimo-codex-acp='npx -y stdio-to-ws "npx -y @zed-industries/codex-acp" --port 3021'
+alias marimo-claude-aco='npx -y stdio-to-ws "npx -y @zed-industries/claude-code-acp" --port 3017'
+alias marimo-pair-sess='uv run --with mcp marimo edit --watch --no-tokens '
+
 # bash specific configs
 if [ -n "$BASH_VERSION" ]; then
-	alias bsource='source ~/.bashrc'
-	alias bconfig='nvim ~/.bashrc'
+  alias bsource='source ~/.bashrc'
+  alias bconfig='nvim ~/.bashrc'
 fi
 
 # zsh specific configs
 if [ -n "$ZSH_VERSION" ]; then
-	alias zsource='source ~/.zshrc'
-	alias zconfig='nvim ~/.zshrc'
+  alias zsource='source ~/.zshrc'
+  alias zconfig='nvim ~/.zshrc'
 fi
