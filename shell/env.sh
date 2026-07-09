@@ -18,6 +18,10 @@ export DISPLAY=$(grep nameserver /etc/resolv.conf | awk '{print $2}'):0.0
 # setting dbus -> needed for Obsidian
 sudo service dbus start >/dev/null 2>&1
 
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion"
+
 # # Bash configs
 # if [ -n "$BASH_VERSION" ]; then
 
