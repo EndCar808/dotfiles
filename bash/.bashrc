@@ -133,3 +133,7 @@ if [ -n "$NVM_DIR" ]; then
   [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # Load nvm
   [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # Load NVM bash completion
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/enda/.local/bin:$PATH"
