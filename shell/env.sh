@@ -1,7 +1,6 @@
 # This is for common/generic environment variables, paths etc
 
 # Updates to PATH
-export PATH="$PATH:/opt/nvim-linux64/bin" # nvim
 export PATH="$PATH:${HOME}/.local/lib/python3.11/site-packages"
 export PATH="$PATH:${HOME}/.local/bin"
 export PATH="$PATH:${HOME}/.cargo/bin"
@@ -16,7 +15,7 @@ export TIMEFMT=$'\n================\nCPU\t%P\nuser\t%*U\nsystem\t%*S\ntotal\t%*E
 export DISPLAY=$(grep nameserver /etc/resolv.conf | awk '{print $2}'):0.0
 
 # setting dbus -> needed for Obsidian
-sudo service dbus start >/dev/null 2>&1
+# sudo service dbus start >/dev/null 2>&1
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
