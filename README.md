@@ -107,14 +107,29 @@ To install [ripgrep](https://github.com/BurntSushi/ripgrep) run
 sudo apt-get install ripgrep
 ```
 
-## Installing `nvim`
+## Installing `nvim` with `bob`
 
-Install `neovim` with the following
+Install [Rust and Cargo](https://rustup.rs/) if needed. Then install [Bob](https://github.com/MordechaiHadad/bob).
 
 ```bash
-sudo add-apt-repository ppa:neovim-ppa/stable
-sudo apt update
-sudo apt install neovim
+sudo apt install build-essential
+cargo install --locked --root "$HOME/.local" bob-nvim
 ```
 
-Then simply use ``stow`` to establish the symlink to the config files. Run `nvim` and the `lazyvim` installer will handle the rest.
+Install the latest stable version of Neovim. Enter `y` when prompted to add Neovim to your `PATH`.
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+bob use stable
+```
+
+Bob links `nvim` into `~/.local/bin`. `shell/env.sh` adds this directory to `PATH` for Bash and Zsh.
+
+From the dotfiles directory, link the config and start Neovim. LazyVim will install the plugins.
+
+```bash
+stow nvim
+nvim
+```
+
+Run `bob use stable` again to upgrade Neovim. Use `bob list` to list installed versions and `bob use <version>` to switch versions.
