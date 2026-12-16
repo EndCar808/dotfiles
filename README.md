@@ -50,7 +50,7 @@ Run the following command to install Oh My Zsh:
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
-**Note:** The installer will create a default `.zshrc` file.
+**Note:** The installer will create a default `.zshrc` file. When stowing the `zsh` package (`stow zsh`), GNU Stow deploys both `~/.zshenv` (universal `PATH` setup for interactive and non-interactive Zsh sessions, including SSH commands) and `~/.zshrc` (interactive Zsh configuration). Back up or move any existing `~/.zshrc` or `~/.zshenv` first.
 
 ### 3. Clone the following plugins
 
@@ -123,7 +123,7 @@ export PATH="$HOME/.local/bin:$PATH"
 bob use stable
 ```
 
-Bob links `nvim` into `~/.local/bin`. `shell/env.sh` adds this directory to `PATH` for Bash and Zsh.
+Bob links `nvim` into `~/.local/bin`. `zsh/.zshenv` adds this directory to `PATH` for all Zsh sessions (interactive and non-interactive), and `shell/env.sh` adds it for Bash and interactive shells.
 
 From the dotfiles directory, link the config and start Neovim. LazyVim will install the plugins.
 

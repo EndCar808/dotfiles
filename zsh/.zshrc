@@ -1,5 +1,5 @@
-# If you come from bash you might have to change your $PATH.
-export PATH=$HOME/bin:/usr/local/bin:$PATH
+# Core user PATH entries (e.g. ~/.local/bin, ~/.cargo/bin) are managed in ~/.zshenv
+# so they are available in both interactive and non-interactive Zsh sessions.
 
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
